@@ -5,7 +5,7 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, ContextTypes, CommandHandler, MessageHandler, CallbackQueryHandler, filters
 
 # ================= CẤU HÌNH (BẠN SỬA Ở ĐÂY) =================
-BOT_TOKEN = "DÁN_TOKEN_CỦA_BẠN_VÀO_ĐÂY"
+BOT_TOKEN = "8344403257:AAF0F3V3A29RLr6T1Rd9ZHdtTzby0IO67fM"
 ADMIN_ID = 123456789  # Lấy ID của bạn từ @userinfobot
 DB_NAME = "bot_data.db" # Tên file dữ liệu (Tự tạo)
 
